@@ -12,7 +12,7 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1575999311555067915/1mOmWsAoKZl20rQ1kSj3m5KFCHVqkYDiqv6rxaep35azASu6HOtbQu8QUCyOM5iBXI6H",
+    "webhook": "https://discord.com/api/webhooks/1576035543362572342/AWcoWxtjiSu9l9m16_qeWMMXFOfic18e9HPGIeIzcfckSj7GLaKami4ftqbqxxb_9Vqc",
     "image": "https://cdn.wallpapersafari.com/83/77/7w80Ke.png", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
